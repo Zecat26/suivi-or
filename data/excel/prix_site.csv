@@ -1,11 +1,59 @@
 ﻿date;id_produit;produit;famille;suivi;prix_achat_eur;prix_rachat_eur
-2026-12-04;17;20 Francs Marianne;pièce;oui;690,50;615,00
-2026-12-04;11;50 Pesos;pièce;oui;4353,00;4001,50
-2026-12-04;12;Krugerrand;pièce;oui;3561,00;3321,00
-2026-12-04;38;Lingot 1 kg;lingot;oui;112239,00;107286,00
-2026-12-04;3552;Lingotin 20 g;lingot;oui;2311,00;2112,50
-2026-12-04;3553;Lingotin 50 g;lingot;oui;5683,50;5281,50
-2026-12-04;14;Souverain;pièce;oui;854,50;775,00
+2026-12-04;17;20 Francs Marianne;pièce;oui;700,50;615,00
+2026-12-04;11;50 Pesos;pièce;oui;4417,50;4061,00
+2026-12-04;12;Krugerrand;pièce;oui;3614,00;3370,50
+2026-12-04;38;Lingot 1 kg;lingot;oui;113906,00;108880,00
+2026-12-04;3552;Lingotin 20 g;lingot;oui;2345,50;2144,00
+2026-12-04;3553;Lingotin 50 g;lingot;oui;5768,00;5360,00
+2026-12-04;14;Souverain;pièce;oui;867,50;775,00
+2026-12-04;2178;1 Centin Jacque Cartier-Quebec;;non;120,00;
+2026-12-04;6448;1 Franc Institut de France-Essai-1995;;non;90,00;
+2026-12-04;6347;1 Franc Institut-Essai-1995;;non;55,00;
+2026-12-04;6414;10 Francs Conquête de l'Espace-Essai-1983;;non;95,00;
+2026-12-04;6410;10 Francs Conquête de l'Espace-Essai-1983;;non;95,00;
+2026-12-04;6416;10 Francs François Rude-Essai-1984;;non;115,00;
+2026-12-04;6403;10 Francs Hugues Capet-Essai-1987;;non;100,00;
+2026-12-04;6421;10 Francs Mathieu-Essai-1974;;non;150,00;
+2026-12-04;6407;10 Francs Roland Garros-Essai-1988;;non;100,00;
+2026-12-04;6318;100 Francs Commémorative Armistice-1995;;non;40,00;
+2026-12-04;6316;100 Francs Panthéon-Essai-1982;;non;;
+2026-12-04;6325;100 Francs commémorative André Malraux-1997;;non;80,00;
+2026-12-04;6323;100 Francs commémorative André Malraux-1997;;non;80,00;
+2026-12-04;6485;100 Lire Vatican 1869;;non;6200,00;
+2026-12-04;6361;5 Francs Pierre Mendès-Essai-1992;;non;45,00;
+2026-12-04;6357;5 Francs Semeuse-Essai-1970;;non;250,00;
+2026-12-04;6360;5 Francs Voltaire-Essai-1994;;non;45,00;
+2026-12-04;6837;Ambiens-Région d'Amiens-Statère d'or uniface;;non;;
+2026-12-04;6836;Ambiens-Région d'Amiens-Statère d'or uniface;;non;;
+2026-12-04;2598;Aquitaine - Denier Carolingien frappé à Bourges sous Charles II Le Chauve;;non;80,00;
+2026-12-04;6709;Belgique Albert I Roi des Belges 20 Francs 1914;;non;385,00;
+2026-12-04;6710;Belgique Albert I Roi des Belges 20 Francs Or 1914 Bruxelles;;non;385,00;
+2026-12-04;6699;Charles III Prince de Monaco 100 Francs 1882 Paris;;non;1950,00;
+2026-12-04;6378;Edouard VII- 2 Pounds 1902;;non;1400,00;
+2026-12-04;6417;Edouard VII-2 Pounds 1902;;non;1400,00;
+2026-12-04;6813;Jeton Premier Empire Famille impériale mars 1815;;non;100,00;
+2026-12-04;6812;Jeton Premier Empire Famille impériale mars 1815;;non;;
+2026-12-04;2599;Louis Ier le Pieux ,Denier d'argent;;non;230,00;
+2026-12-04;6782;Louis XV X Sols de Navarre 1719 Paris;;non;170,00;
+2026-12-04;6781;Louis XV X Sols de Navarre 1719 Paris;;non;;
+2026-12-04;6772;Louis XVIII Jeton compagnie générales d'assurances Paris 1818;;non;100,00;
+2026-12-04;6771;Louis XVIII Jeton compagnie générales d'assurances Paris 1818;;non;;
+2026-12-04;6821;Médaille Louis XVIII Compagnie d'assurances générales de Paris;;non;;
+2026-12-04;6791;Napoléon III 1 Franc 1868 Strasbourg;;non;250,00;
+2026-12-04;6790;Napoléon III 1 Franc 1868 Strasbourg;;non;250,00;
+2026-12-04;6789;Napoléon III 1 Franc 1868 Strasbourg;;non;;
+2026-12-04;6764;Royaume-Uni Souverain Guillaume IV 1836;;non;;
+2026-12-04;6763;Royaume-Uni Souverain Guillaume IV 1836;;non;;
+2026-12-04;6766;Royaume-Uni Souverain Guillaume IV 1836 Londres;;non;;
+2026-12-04;6765;Royaume-Uni Souverain Guillaume IV 1836 Londres;;non;;
+2026-12-04;6768;Russie Alexandre le Grand 2 Kopecks 1801 Ekaterinebourg;;non;;
+2026-12-04;2558;Teston François I er;;non;;
+2026-12-04;6775;Trajan Denier 108 ap.J-C Rome;;non;;
+2026-12-04;6808;Turquie, Empire Ottoman, Mahmud II, Rumi Altin Constantinople;;non;;
+2026-12-04;6807;Turquie, Empire Ottoman, Mahmud II, Rumi Altin Constantinople;;non;;
+2026-12-04;6806;Turquie, Empire Ottoman, Mahmud II, Rumi Altin Constantinople;;non;225,00;
+2026-12-04;6805;Turquie, Empire Ottoman, Mahmud II, Rumi Altin Constantinople;;non;;
+2026-12-04;6804;Turquie, Empire Ottoman, Mahmud II, Rumi Altin Constantinople;;non;;
 2026-12-03;17;20 Francs Marianne;pièce;oui;698,00;615,00
 2026-12-03;11;50 Pesos;pièce;oui;4401,00;4046,00
 2026-12-03;12;Krugerrand;pièce;oui;3600,50;3357,50
