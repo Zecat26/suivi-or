@@ -1,4 +1,11 @@
 date,id_produit,produit,famille,suivi,prix_achat_eur,prix_rachat_eur
+2026-12-21,17,20 Francs Marianne,pièce,oui,654.5,605.0
+2026-12-21,11,50 Pesos,pièce,oui,4234.0,3987.0
+2026-12-21,12,Krugerrand,pièce,oui,3541.5,3309.0
+2026-12-21,38,Lingot 1 kg,lingot,oui,111387.0,107440.0
+2026-12-21,3552,Lingotin 20 g,lingot,oui,2302.5,2104.5
+2026-12-21,3553,Lingotin 50 g,lingot,oui,5652.0,5262.0
+2026-12-21,14,Souverain,pièce,oui,851.5,780.0
 2026-12-18,17,20 Francs Marianne,pièce,oui,655.5,605.0
 2026-12-18,11,50 Pesos,pièce,oui,4239.0,3992.0
 2026-12-18,12,Krugerrand,pièce,oui,3545.5,3313.0
