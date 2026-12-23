@@ -1,4 +1,11 @@
 date,symbole,etf,cloture_eur
+2026-12-23,4GLD.DE,Xetra-Gold,108.11
+2026-12-23,8PSG.DE,Invesco Physical Gold ETC,323.22
+2026-12-23,G2X.DE,VanEck Gold Miners UCITS ETF,81.8
+2026-12-23,GLDA.DE,Amundi Physical Gold ETC,133.14
+2026-12-23,IS0E.DE,iShares Gold Producers UCITS ETF,33.95
+2026-12-23,PPFB.DE,iShares Physical Gold ETC,65.19
+2026-12-23,XAD5.DE,Xtrackers Physical Gold ETC (EUR),321.68
 2026-12-22,4GLD.DE,Xetra-Gold,108.15
 2026-12-22,8PSG.DE,Invesco Physical Gold ETC,323.44
 2026-12-22,G2X.DE,VanEck Gold Miners UCITS ETF,81.43
@@ -7,12 +14,12 @@ date,symbole,etf,cloture_eur
 2026-12-22,PPFB.DE,iShares Physical Gold ETC,65.23
 2026-12-22,XAD5.DE,Xtrackers Physical Gold ETC (EUR),321.86
 2026-12-21,4GLD.DE,Xetra-Gold,108.96
-2026-12-21,8PSG.DE,Invesco Physical Gold ETC,325.8
+2026-12-21,8PSG.DE,Invesco Physical Gold ETC,347.98
 2026-12-21,G2X.DE,VanEck Gold Miners UCITS ETF,81.68
 2026-12-21,GLDA.DE,Amundi Physical Gold ETC,134.17
 2026-12-21,IS0E.DE,iShares Gold Producers UCITS ETF,33.85
 2026-12-21,PPFB.DE,iShares Physical Gold ETC,65.71
-2026-12-21,XAD5.DE,Xtrackers Physical Gold ETC (EUR),324.24
+2026-12-21,XAD5.DE,Xtrackers Physical Gold ETC (EUR),346.28
 2026-12-18,4GLD.DE,Xetra-Gold,109.8
 2026-12-18,8PSG.DE,Invesco Physical Gold ETC,328.36
 2026-12-18,G2X.DE,VanEck Gold Miners UCITS ETF,81.59
