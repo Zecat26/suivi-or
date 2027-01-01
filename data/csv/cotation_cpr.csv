@@ -1,4 +1,11 @@
 date,id_produit,produit,famille,cotation_eur
+2027-01-01,11,50 Pesos,pièce,4130.0
+2027-01-01,12,Krugerrand,pièce,3550.0
+2027-01-01,14,Souverain,pièce,820.0
+2027-01-01,17,20 Francs Marianne,pièce,614.0
+2027-01-01,38,Lingot 1 kg,lingot,106110.0
+2027-01-01,3552,Lingotin 20 g,lingot,2355.0
+2027-01-01,3553,Lingotin 50 g,lingot,5790.0
 2026-12-31,11,50 Pesos,pièce,4130.0
 2026-12-31,12,Krugerrand,pièce,3550.0
 2026-12-31,14,Souverain,pièce,820.0
